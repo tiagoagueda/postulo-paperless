@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: postulo-paperless\n"
-"PO-Revision-Date: 2026-10-22 21:56+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-12-26 00:18+0000\n"
+"Last-Translator: Tiago Águeda <tiago.agueda@tiagoagueda.com>\n"
 "Language-Team: Tigrinya <https://translate.tiagoagueda.com/projects/postulo/plugin-paperless/ti/>\n"
 "Language: ti\n"
 "MIME-Version: 1.0\n"
@@ -15,74 +15,79 @@ msgstr ""
 "X-Generator: postulo scripts/messages.py\n"
 
 #: src/postulo_paperless/store.py
+#, fuzzy
 msgid "A URL field on each document leading back to the application here, created in Paperless if missing. Leave blank for none."
-msgstr ""
+msgstr "ኣብ ነፍሲ ወከፍ ሰነድ ዘሎ፣ ናብቲ ኣብዚ ዘሎ መመልከቲ ዝመልስ ዓውዲ URL፣ እንተ ዘይሃልዩ ኣብ Paperless ይፍጠር። እንተ ዘይደሊኹም ባዶ ግደፉዎ።"
 
 #: src/postulo_paperless/store.py
 msgid "API token"
-msgstr ""
+msgstr "ቶከን API"
 
 #: src/postulo_paperless/store.py
+#, fuzzy
 msgid "Custom field for the application's link"
-msgstr ""
+msgstr "ፍሉይ ዓውዲ ንመላግቦ ናይቲ መመልከቲ"
 
 #: src/postulo_paperless/store.py
 msgid "From your Paperless profile. Stored encrypted; never shown again."
-msgstr ""
+msgstr "ካብ ናትኩም ፕሮፋይል Paperless። ተመስጢሩ ይዕቀብ፤ ድሕሪኡ ፈጺሙ ኣይርአን እዩ።"
 
 #: src/postulo_paperless/store.py
 msgid "Give the whole address, beginning with https://."
-msgstr ""
+msgstr "ብhttps:// ዝጅምር ምሉእ ኣድራሻ ኣእትዉ።"
 
 #: src/postulo_paperless/store.py
 msgid "Paperless address"
-msgstr ""
+msgstr "ኣድራሻ Paperless"
 
 #: src/postulo_paperless/store.py
 msgid "Paperless answered with more than this plugin reads, or too slowly."
-msgstr ""
+msgstr "Paperless እዚ ፕላጊን ከንብቦ ካብ ዝኽእል ንላዕሊ መሊሱ፣ ወይ ኣዝዩ ደንጉዩ መሊሱ።"
 
 #: src/postulo_paperless/store.py
+#, fuzzy
 msgid "Paperless consumed the document but gave no id."
-msgstr ""
+msgstr "Paperless ነቲ ሰነድ ተቐቢሉዎ፣ ግን መለለዪ ኣይሃበን።"
 
 #: src/postulo_paperless/store.py
-#, python-format
+#, fuzzy, python-format
 msgid "Paperless could not consume the document: %(reason)s"
-msgstr ""
+msgstr "Paperless ነቲ ሰነድ ክቕበሎ ኣይከኣለን: %(reason)s"
 
 #: src/postulo_paperless/store.py
+#, fuzzy
 msgid "Paperless is still consuming the document; it will be checked again."
-msgstr ""
+msgstr "Paperless ነቲ ሰነድ ገና የዳልዎ ኣሎ፤ መሊሱ ክፍተሽ እዩ።"
 
 #: src/postulo_paperless/store.py
 #, python-format
 msgid "Paperless no longer accepts the API token (%(reason)s). Enter a current one, then switch the connection on again."
-msgstr ""
+msgstr "Paperless ነቲ ቶከን API ድሕሪ ሕጂ ኣይቅበሎን እዩ (%(reason)s)። ንቡር ቶከን ኣእትዉ፣ ድሕሪኡ ነቲ ምትእስሳር መሊስኩም ወልዑዎ።"
 
 #: src/postulo_paperless/store.py
 msgid "Paperless-ngx"
-msgstr ""
+msgstr "Paperless-ngx"
 
 #: src/postulo_paperless/store.py
+#, fuzzy
 msgid "Put on every document that came from Postulo. Leave blank for none."
-msgstr ""
+msgstr "ኣብ ኩሉ ካብ Postulo ዝመጸ ሰነድ ይግበር። እንተ ዘይደሊኹም ባዶ ግደፉዎ።"
 
 #: src/postulo_paperless/store.py
 #, python-format
 msgid "Reachable. The archive holds %(count)d document."
 msgid_plural "Reachable. The archive holds %(count)d documents."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "ክብጻሕ ይከኣል እዩ። እቲ ኣርካይቭ %(count)d ሰነድ ሒዙ ኣሎ።"
+msgstr[1] "ክብጻሕ ይከኣል እዩ። እቲ ኣርካይቭ %(count)d ሰነዳት ሒዙ ኣሎ።"
 
 #: src/postulo_paperless/store.py
 msgid "Tag"
-msgstr ""
+msgstr "ምልክት"
 
 #: src/postulo_paperless/store.py
 msgid "This would send your API token unencrypted to a server on the internet, where anything along the way can read it. Use https://."
-msgstr ""
+msgstr "እዚ ናትኩም ቶከን API ከይተመስጠረ ናብ ሓደ ኣብ ኢንተርነት ዘሎ ሰርቨር ክልእኾ እዩ፣ ኣብኡ ድማ ኣብ መንገዲ ዘሎ ዝኾነ ነገር ከንብቦ ይኽእል። ብhttps:// ተጠቐሙ።"
 
 #: src/postulo_paperless/store.py
 msgid "Where you open Paperless, e.g. https://paperless.example.org."
-msgstr ""
+msgstr "Paperless እትኸፍቱሉ ኣድራሻ፣ ንኣብነት https://paperless.example.org።"

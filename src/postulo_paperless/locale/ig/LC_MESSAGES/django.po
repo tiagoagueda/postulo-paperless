@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: postulo-paperless\n"
-"PO-Revision-Date: 2026-10-22 21:56+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-12-23 14:36+0000\n"
+"Last-Translator: Tiago Águeda <tiago.agueda@tiagoagueda.com>\n"
 "Language-Team: Igbo <https://translate.tiagoagueda.com/projects/postulo/plugin-paperless/ig/>\n"
 "Language: ig\n"
 "MIME-Version: 1.0\n"
@@ -15,73 +15,79 @@ msgstr ""
 "X-Generator: postulo scripts/messages.py\n"
 
 #: src/postulo_paperless/store.py
+#, fuzzy
 msgid "A URL field on each document leading back to the application here, created in Paperless if missing. Leave blank for none."
-msgstr ""
+msgstr "Mpaghara ndenye URL n’akwụkwọ ọ bụla na-eduga azụ na arịrịọ ọrụ ebe a, nke a na-emepụta na Paperless ma ọ bụrụ na ọ dịghị. Hapụ ya ka ọ tọgbọ chakoo ma ọ bụrụ na ịchọghị nke ọ bụla."
 
 #: src/postulo_paperless/store.py
 msgid "API token"
-msgstr ""
+msgstr "Token API"
 
 #: src/postulo_paperless/store.py
 msgid "Custom field for the application's link"
-msgstr ""
+msgstr "Mpaghara ndenye ahaziri maka linkị arịrịọ ọrụ"
 
 #: src/postulo_paperless/store.py
+#, fuzzy
 msgid "From your Paperless profile. Stored encrypted; never shown again."
-msgstr ""
+msgstr "Site na profaịlụ Paperless gị. A na-echekwa ya n’ezoro ezo; a gaghị egosi ya ọzọ."
 
 #: src/postulo_paperless/store.py
 msgid "Give the whole address, beginning with https://."
-msgstr ""
+msgstr "Nye adreesị ahụ zuru ezu, malite na https://."
 
 #: src/postulo_paperless/store.py
 msgid "Paperless address"
-msgstr ""
+msgstr "Adreesị Paperless"
 
 #: src/postulo_paperless/store.py
+#, fuzzy
 msgid "Paperless answered with more than this plugin reads, or too slowly."
-msgstr ""
+msgstr "Paperless zara ihe karịrị ihe plugin a na-agụ, ma ọ bụ nwayọọ nwayọọ karịa."
 
 #: src/postulo_paperless/store.py
+#, fuzzy
 msgid "Paperless consumed the document but gave no id."
-msgstr ""
+msgstr "Paperless nabatara akwụkwọ ahụ mana o nyeghị id."
 
 #: src/postulo_paperless/store.py
-#, python-format
+#, fuzzy, python-format
 msgid "Paperless could not consume the document: %(reason)s"
-msgstr ""
+msgstr "Paperless enweghị ike ịnabata akwụkwọ ahụ: %(reason)s"
 
 #: src/postulo_paperless/store.py
+#, fuzzy
 msgid "Paperless is still consuming the document; it will be checked again."
-msgstr ""
+msgstr "Paperless ka na-anabata akwụkwọ ahụ; a ga-elele ya ọzọ."
 
 #: src/postulo_paperless/store.py
-#, python-format
+#, fuzzy, python-format
 msgid "Paperless no longer accepts the API token (%(reason)s). Enter a current one, then switch the connection on again."
-msgstr ""
+msgstr "Paperless anaghịzi anabata token API ahụ (%(reason)s). Tinye nke dị ugbu a, wee gbanye njikọ ahụ ọzọ."
 
 #: src/postulo_paperless/store.py
 msgid "Paperless-ngx"
-msgstr ""
+msgstr "Paperless-ngx"
 
 #: src/postulo_paperless/store.py
 msgid "Put on every document that came from Postulo. Leave blank for none."
-msgstr ""
+msgstr "A na-etinye ya n’akwụkwọ ọ bụla si na Postulo. Hapụ ya ka ọ tọgbọ chakoo ma ọ bụrụ na ịchọghị nke ọ bụla."
 
 #: src/postulo_paperless/store.py
 #, python-format
 msgid "Reachable. The archive holds %(count)d document."
 msgid_plural "Reachable. The archive holds %(count)d documents."
-msgstr[0] ""
+msgstr[0] "A pụrụ iru ya. Faịlụ ahụ nwere akwụkwọ %(count)d."
 
 #: src/postulo_paperless/store.py
 msgid "Tag"
-msgstr ""
+msgstr "Mkpado"
 
 #: src/postulo_paperless/store.py
+#, fuzzy
 msgid "This would send your API token unencrypted to a server on the internet, where anything along the way can read it. Use https://."
-msgstr ""
+msgstr "Nke a ga-ezipu token API gị n’ezoghị ezo na sava dị n’ịntanetị, ebe ihe ọ bụla nọ n’ụzọ nwere ike ịgụ ya. Jiri https://."
 
 #: src/postulo_paperless/store.py
 msgid "Where you open Paperless, e.g. https://paperless.example.org."
-msgstr ""
+msgstr "Ebe ị na-emepe Paperless, dịka ọmụmaatụ https://paperless.example.org."

@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: postulo-paperless\n"
-"PO-Revision-Date: 2026-10-22 21:56+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-12-26 02:06+0000\n"
+"Last-Translator: Tiago Águeda <tiago.agueda@tiagoagueda.com>\n"
 "Language-Team: Tswana <https://translate.tiagoagueda.com/projects/postulo/plugin-paperless/tn/>\n"
 "Language: tn\n"
 "MIME-Version: 1.0\n"
@@ -15,74 +15,82 @@ msgstr ""
 "X-Generator: postulo scripts/messages.py\n"
 
 #: src/postulo_paperless/store.py
+#, fuzzy
 msgid "A URL field on each document leading back to the application here, created in Paperless if missing. Leave blank for none."
-msgstr ""
+msgstr "Lebokoso la URL mo tokomaneng nngwe le nngwe le le boelang kwa kopong fano, le dirwa mo Paperless fa le seyo. Le tlogele le se na sepe fa o sa batle lepe."
 
 #: src/postulo_paperless/store.py
 msgid "API token"
-msgstr ""
+msgstr "Thokene ya API"
 
 #: src/postulo_paperless/store.py
+#, fuzzy
 msgid "Custom field for the application's link"
-msgstr ""
+msgstr "Lebokoso le o itiretseng lone la linki ya kopo"
 
 #: src/postulo_paperless/store.py
+#, fuzzy
 msgid "From your Paperless profile. Stored encrypted; never shown again."
-msgstr ""
+msgstr "Go tswa mo porofaeleng ya gago ya Paperless. E bolokwa e fetoletswe mo khoutung ya sephiri; ga e bontshiwe gape le ka motlha."
 
 #: src/postulo_paperless/store.py
 msgid "Give the whole address, beginning with https://."
-msgstr ""
+msgstr "Neela aterese yotlhe, e simolola ka https://."
 
 #: src/postulo_paperless/store.py
 msgid "Paperless address"
-msgstr ""
+msgstr "Aterese ya Paperless"
 
 #: src/postulo_paperless/store.py
+#, fuzzy
 msgid "Paperless answered with more than this plugin reads, or too slowly."
-msgstr ""
+msgstr "Paperless e arabile ka go le gontsi go feta se tlaleletso e e se balang, kgotsa ka bonya thata."
 
 #: src/postulo_paperless/store.py
+#, fuzzy
 msgid "Paperless consumed the document but gave no id."
-msgstr ""
+msgstr "Paperless e amogetse tokomane mme ga e a neela ID."
 
 #: src/postulo_paperless/store.py
-#, python-format
+#, fuzzy, python-format
 msgid "Paperless could not consume the document: %(reason)s"
-msgstr ""
+msgstr "Paperless e paletswe ke go amogela tokomane: %(reason)s"
 
 #: src/postulo_paperless/store.py
+#, fuzzy
 msgid "Paperless is still consuming the document; it will be checked again."
-msgstr ""
+msgstr "Paperless e sa ntse e amogela tokomane; e tla tlhatlhobiwa gape."
 
 #: src/postulo_paperless/store.py
-#, python-format
+#, fuzzy, python-format
 msgid "Paperless no longer accepts the API token (%(reason)s). Enter a current one, then switch the connection on again."
-msgstr ""
+msgstr "Paperless ga e tlhole e amogela thokene ya API (%(reason)s). Tsenya e e dirang jaanong, morago o tshube kgolagano gape."
 
 #: src/postulo_paperless/store.py
 msgid "Paperless-ngx"
-msgstr ""
+msgstr "Paperless-ngx"
 
 #: src/postulo_paperless/store.py
+#, fuzzy
 msgid "Put on every document that came from Postulo. Leave blank for none."
-msgstr ""
+msgstr "E tsenngwa mo tokomaneng nngwe le nngwe e e tswang kwa Postulo. E tlogele e se na sepe fa o sa batle epe."
 
 #: src/postulo_paperless/store.py
-#, python-format
+#, fuzzy, python-format
 msgid "Reachable. The archive holds %(count)d document."
 msgid_plural "Reachable. The archive holds %(count)d documents."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "E a fitlhelelwa. Akhaefe e na le tokomane e le %(count)d."
+msgstr[1] "E a fitlhelelwa. Akhaefe e na le ditokomane di le %(count)d."
 
 #: src/postulo_paperless/store.py
 msgid "Tag"
-msgstr ""
+msgstr "Thege"
 
 #: src/postulo_paperless/store.py
+#, fuzzy
 msgid "This would send your API token unencrypted to a server on the internet, where anything along the way can read it. Use https://."
-msgstr ""
+msgstr "Seno se tla romela thokene ya gago ya API e sa fetolelwa mo khoutung ya sephiri kwa seveng e e mo inthaneteng, kwa sengwe le sengwe se se mo tseleng se ka e balang. Dirisa https://."
 
 #: src/postulo_paperless/store.py
 msgid "Where you open Paperless, e.g. https://paperless.example.org."
-msgstr ""
+msgstr "Kwa o bulang Paperless gone, sekai: https://paperless.example.org."

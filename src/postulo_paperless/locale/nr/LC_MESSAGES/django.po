@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: postulo-paperless\n"
-"PO-Revision-Date: 2026-10-22 21:56+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-12-26 08:06+0000\n"
+"Last-Translator: Tiago Águeda <tiago.agueda@tiagoagueda.com>\n"
 "Language-Team: Ndebele (Southern) <https://translate.tiagoagueda.com/projects/postulo/plugin-paperless/nr/>\n"
 "Language: nr\n"
 "MIME-Version: 1.0\n"
@@ -15,74 +15,83 @@ msgstr ""
 "X-Generator: postulo scripts/messages.py\n"
 
 #: src/postulo_paperless/store.py
+#, fuzzy
 msgid "A URL field on each document leading back to the application here, created in Paperless if missing. Leave blank for none."
-msgstr ""
+msgstr "Isikhala se-URL emtlolweni ngamunye esibuyelako esibaweni lapha, senziwa ku-Paperless nange singekho. Tjhiya kunganalitho nange ungasifuni."
 
 #: src/postulo_paperless/store.py
 msgid "API token"
-msgstr ""
+msgstr "Ithokheni ye-API"
 
 #: src/postulo_paperless/store.py
+#, fuzzy
 msgid "Custom field for the application's link"
-msgstr ""
+msgstr "Isikhala okuzenzeleko selinki yesibawo"
 
 #: src/postulo_paperless/store.py
+#, fuzzy
 msgid "From your Paperless profile. Stored encrypted; never shown again."
-msgstr ""
+msgstr "Ivela kuphrofayili yakho ye-Paperless. Ibulungwa ifihlwe ngekhowudu; ayisatjengiswa godu."
 
 #: src/postulo_paperless/store.py
 msgid "Give the whole address, beginning with https://."
-msgstr ""
+msgstr "Tlola i-adresi yoke, ethomako nge-https://."
 
 #: src/postulo_paperless/store.py
 msgid "Paperless address"
-msgstr ""
+msgstr "I-adresi ye-Paperless"
 
 #: src/postulo_paperless/store.py
+#, fuzzy
 msgid "Paperless answered with more than this plugin reads, or too slowly."
-msgstr ""
+msgstr "I-Paperless iphendule ngokungaphezulu kwalokho isengezelelo lesi esikufundako, namkha iphendule kabuthaka khulu."
 
 #: src/postulo_paperless/store.py
+#, fuzzy
 msgid "Paperless consumed the document but gave no id."
-msgstr ""
+msgstr "I-Paperless iwungenisile umtlolo kodwana akhange inikele isazisi."
 
 #: src/postulo_paperless/store.py
-#, python-format
+#, fuzzy, python-format
 msgid "Paperless could not consume the document: %(reason)s"
-msgstr ""
+msgstr "I-Paperless ibhalelwe kungenisa umtlolo: %(reason)s"
 
 #: src/postulo_paperless/store.py
+#, fuzzy
 msgid "Paperless is still consuming the document; it will be checked again."
-msgstr ""
+msgstr "I-Paperless isangenisa umtlolo; uzokuhlolwa godu."
 
 #: src/postulo_paperless/store.py
-#, python-format
+#, fuzzy, python-format
 msgid "Paperless no longer accepts the API token (%(reason)s). Enter a current one, then switch the connection on again."
-msgstr ""
+msgstr "I-Paperless ayisayamukeli ithokheni ye-API (%(reason)s). Faka esebenzako, bese uvula ixhumano godu."
 
 #: src/postulo_paperless/store.py
 msgid "Paperless-ngx"
-msgstr ""
+msgstr "Paperless-ngx"
 
 #: src/postulo_paperless/store.py
+#, fuzzy
 msgid "Put on every document that came from Postulo. Leave blank for none."
-msgstr ""
+msgstr "Ifakwa kiyo yoke imitlolo evelako ku-Postulo. Tjhiya kunganalitho nange ungayifuni."
 
 #: src/postulo_paperless/store.py
-#, python-format
+#, fuzzy, python-format
 msgid "Reachable. The archive holds %(count)d document."
 msgid_plural "Reachable. The archive holds %(count)d documents."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Iyafikeleleka. I-akhayivu inomtlolo o-%(count)d."
+msgstr[1] "Iyafikeleleka. I-akhayivu inemitlolo emi-%(count)d."
 
 #: src/postulo_paperless/store.py
 msgid "Tag"
-msgstr ""
+msgstr "Ithegi"
 
 #: src/postulo_paperless/store.py
+#, fuzzy
 msgid "This would send your API token unencrypted to a server on the internet, where anything along the way can read it. Use https://."
-msgstr ""
+msgstr "Lokhu bekuzokuthumela ithokheni yakho ye-API ingakafihlwa ngekhowudu eseveni eku-inthanethi, lapho nanyana ngubani osendleleni angayifunda khona. Sebenzisa i-https://."
 
 #: src/postulo_paperless/store.py
+#, fuzzy
 msgid "Where you open Paperless, e.g. https://paperless.example.org."
-msgstr ""
+msgstr "Lapho uvula khona i-Paperless, isib. https://paperless.example.org."

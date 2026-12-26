@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: postulo-paperless\n"
-"PO-Revision-Date: 2026-10-22 21:55+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-12-23 14:36+0000\n"
+"Last-Translator: Tiago Águeda <tiago.agueda@tiagoagueda.com>\n"
 "Language-Team: Afrikaans <https://translate.tiagoagueda.com/projects/postulo/plugin-paperless/af/>\n"
 "Language: af\n"
 "MIME-Version: 1.0\n"
@@ -16,73 +16,73 @@ msgstr ""
 
 #: src/postulo_paperless/store.py
 msgid "A URL field on each document leading back to the application here, created in Paperless if missing. Leave blank for none."
-msgstr ""
+msgstr "’n URL-veld op elke dokument wat terug lei na die aansoek hier, in Paperless geskep as dit ontbreek. Laat leeg vir geen."
 
 #: src/postulo_paperless/store.py
 msgid "API token"
-msgstr ""
+msgstr "API-token"
 
 #: src/postulo_paperless/store.py
 msgid "Custom field for the application's link"
-msgstr ""
+msgstr "Pasgemaakte veld vir die aansoek se skakel"
 
 #: src/postulo_paperless/store.py
 msgid "From your Paperless profile. Stored encrypted; never shown again."
-msgstr ""
+msgstr "Van jou Paperless-profiel. Geënkripteer gestoor; nooit weer gewys nie."
 
 #: src/postulo_paperless/store.py
 msgid "Give the whole address, beginning with https://."
-msgstr ""
+msgstr "Gee die hele adres, wat met https:// begin."
 
 #: src/postulo_paperless/store.py
 msgid "Paperless address"
-msgstr ""
+msgstr "Paperless-adres"
 
 #: src/postulo_paperless/store.py
 msgid "Paperless answered with more than this plugin reads, or too slowly."
-msgstr ""
+msgstr "Paperless het geantwoord met meer as wat hierdie inprop lees, of te stadig."
 
 #: src/postulo_paperless/store.py
 msgid "Paperless consumed the document but gave no id."
-msgstr ""
+msgstr "Paperless het die dokument verwerk, maar geen id gegee nie."
 
 #: src/postulo_paperless/store.py
 #, python-format
 msgid "Paperless could not consume the document: %(reason)s"
-msgstr ""
+msgstr "Paperless kon nie die dokument verwerk nie: %(reason)s"
 
 #: src/postulo_paperless/store.py
 msgid "Paperless is still consuming the document; it will be checked again."
-msgstr ""
+msgstr "Paperless verwerk nog die dokument; dit sal weer nagegaan word."
 
 #: src/postulo_paperless/store.py
 #, python-format
 msgid "Paperless no longer accepts the API token (%(reason)s). Enter a current one, then switch the connection on again."
-msgstr ""
+msgstr "Paperless aanvaar nie meer die API-token nie (%(reason)s). Voer ’n huidige een in en skakel dan die verbinding weer aan."
 
 #: src/postulo_paperless/store.py
 msgid "Paperless-ngx"
-msgstr ""
+msgstr "Paperless-ngx"
 
 #: src/postulo_paperless/store.py
 msgid "Put on every document that came from Postulo. Leave blank for none."
-msgstr ""
+msgstr "Op elke dokument geplaas wat van Postulo gekom het. Laat leeg vir geen."
 
 #: src/postulo_paperless/store.py
 #, python-format
 msgid "Reachable. The archive holds %(count)d document."
 msgid_plural "Reachable. The archive holds %(count)d documents."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Bereikbaar. Die argief bevat %(count)d dokument."
+msgstr[1] "Bereikbaar. Die argief bevat %(count)d dokumente."
 
 #: src/postulo_paperless/store.py
 msgid "Tag"
-msgstr ""
+msgstr "Etiket"
 
 #: src/postulo_paperless/store.py
 msgid "This would send your API token unencrypted to a server on the internet, where anything along the way can read it. Use https://."
-msgstr ""
+msgstr "Dit sou jou API-token ongeënkripteer na ’n bediener op die internet stuur, waar enigiets langs die pad dit kan lees. Gebruik https://."
 
 #: src/postulo_paperless/store.py
 msgid "Where you open Paperless, e.g. https://paperless.example.org."
-msgstr ""
+msgstr "Waar jy Paperless oopmaak, bv. https://paperless.example.org."

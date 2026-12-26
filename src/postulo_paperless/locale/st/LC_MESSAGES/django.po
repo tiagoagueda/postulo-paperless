@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: postulo-paperless\n"
-"PO-Revision-Date: 2026-10-22 21:56+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-12-25 17:46+0000\n"
+"Last-Translator: Tiago Águeda <tiago.agueda@tiagoagueda.com>\n"
 "Language-Team: Sotho (Southern) <https://translate.tiagoagueda.com/projects/postulo/plugin-paperless/st/>\n"
 "Language: st\n"
 "MIME-Version: 1.0\n"
@@ -15,74 +15,80 @@ msgstr ""
 "X-Generator: postulo scripts/messages.py\n"
 
 #: src/postulo_paperless/store.py
+#, fuzzy
 msgid "A URL field on each document leading back to the application here, created in Paperless if missing. Leave blank for none."
-msgstr ""
+msgstr "Lebala la URL tokomaneng ka nngwe le kgutlelang kopong ya mosebetsi mona, le thehwang ho Paperless ha le le siyo. Le siye le se na letho haeba o sa le batle."
 
 #: src/postulo_paperless/store.py
 msgid "API token"
-msgstr ""
+msgstr "Thokene ya API"
 
 #: src/postulo_paperless/store.py
+#, fuzzy
 msgid "Custom field for the application's link"
-msgstr ""
+msgstr "Lebala le ikgethileng la sehokelo sa kopo ya mosebetsi"
 
 #: src/postulo_paperless/store.py
 msgid "From your Paperless profile. Stored encrypted; never shown again."
-msgstr ""
+msgstr "E tswa profaeleng ya hao ya Paperless. E bolokwa e sireleditswe ka enkripshene; ha e sa tla bontshwa hape."
 
 #: src/postulo_paperless/store.py
 msgid "Give the whole address, beginning with https://."
-msgstr ""
+msgstr "Fana ka aterese e felletseng, e qalang ka https://."
 
 #: src/postulo_paperless/store.py
 msgid "Paperless address"
-msgstr ""
+msgstr "Aterese ya Paperless"
 
 #: src/postulo_paperless/store.py
+#, fuzzy
 msgid "Paperless answered with more than this plugin reads, or too slowly."
-msgstr ""
+msgstr "Paperless e arabile ka ho fetang seo tlatsetso ena e se balang, kapa e arabile butle haholo."
 
 #: src/postulo_paperless/store.py
+#, fuzzy
 msgid "Paperless consumed the document but gave no id."
-msgstr ""
+msgstr "Paperless e sebetsane le tokomane empa ha e a fana ka letshwao la boitsebiso."
 
 #: src/postulo_paperless/store.py
 #, python-format
 msgid "Paperless could not consume the document: %(reason)s"
-msgstr ""
+msgstr "Paperless e hlolehile ho sebetsana le tokomane: %(reason)s"
 
 #: src/postulo_paperless/store.py
 msgid "Paperless is still consuming the document; it will be checked again."
-msgstr ""
+msgstr "Paperless e sa ntse e sebetsana le tokomane; e tla hlahlojwa hape."
 
 #: src/postulo_paperless/store.py
 #, python-format
 msgid "Paperless no longer accepts the API token (%(reason)s). Enter a current one, then switch the connection on again."
-msgstr ""
+msgstr "Paperless ha e sa amohela thokene ya API (%(reason)s). Kenya e sebetsang hona jwale, ebe o bulela kgokahano hape."
 
 #: src/postulo_paperless/store.py
 msgid "Paperless-ngx"
-msgstr ""
+msgstr "Paperless-ngx"
 
 #: src/postulo_paperless/store.py
+#, fuzzy
 msgid "Put on every document that came from Postulo. Leave blank for none."
-msgstr ""
+msgstr "E kenngwa tokomaneng e nngwe le e nngwe e tswang ho Postulo. E siye e se na letho haeba o sa e batle."
 
 #: src/postulo_paperless/store.py
 #, python-format
 msgid "Reachable. The archive holds %(count)d document."
 msgid_plural "Reachable. The archive holds %(count)d documents."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "E a fihlelleha. Akhaeve e na le tokomane e %(count)d."
+msgstr[1] "E a fihlelleha. Akhaeve e na le ditokomane tse %(count)d."
 
 #: src/postulo_paperless/store.py
 msgid "Tag"
-msgstr ""
+msgstr "Thege"
 
 #: src/postulo_paperless/store.py
+#, fuzzy
 msgid "This would send your API token unencrypted to a server on the internet, where anything along the way can read it. Use https://."
-msgstr ""
+msgstr "Sena se ne se tla romela thokene ya hao ya API e sa sireletswa ka enkripshene ho seva e inthaneteng, moo eng kapa eng e tseleng e ka e balang. Sebedisa https://."
 
 #: src/postulo_paperless/store.py
 msgid "Where you open Paperless, e.g. https://paperless.example.org."
-msgstr ""
+msgstr "Moo o bulang Paperless teng, mohlala https://paperless.example.org."
